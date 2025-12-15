@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iky for Alizaa - Kisah Cinta Abadi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --pink-light: #ffdde1;
+            --pink-medium: #f8a5c2;
+            --pink-dark: #f78fb3;
+            --pink-deep: #e84393;
+            --pink-soft: #ffe6ee;
+            --gold: #ffd700;
+            --text-color: #5a3d5c;
+            --shadow: rgba(232, 67, 147, 0.25);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--pink-soft);
+            color: var(--text-color);
+            overflow-x: hidden;
+            position: relative;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 200, 220, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 180, 220, 0.1) 0%, transparent 20%);
+        }
+
+        /* Background elements dengan lebih banyak ornamen */
+        .background-ornaments {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .ornament {
+            position: absolute;
+            opacity: 0.08;
+            color: var(--pink-deep);
+        }
+
+        .ornament.heart {
+            font-size: 28px;
+        }
+
+        .ornament.bear {
+            font-size: 36px;
+        }
+
+        .ornament.flower {
+            font-size: 32px;
+        }
+
+        .ornament.star {
+            font-size: 24px;
+            color: var(--gold);
+        }
+
+        .ornament.ring {
+            font-size: 30px;
+        }
+
+        /* Header dengan efek khusus */
+        header {
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-deep) 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 15px 40px var(--shadow);
+            margin-bottom: 50px;
+            position: relative;
+            overflow: hidden;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: white;
+            margin-bottom: 15px;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+            line-height: 1.1;
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: white;
+            font-weight: 300;
+            margin-bottom: 30px;
+            font-family: 'Playfair Display', serif;
+            opacity: 0.95;
+        }
+
+        .header-ornaments {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        /* Container yang lebih lebar */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Love Message Section dengan desain mewah */
+        .love-message {
+            background-color: white;
+            border-radius: 25px;
+            padding: 50px;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 40px var(--shadow);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--pink-medium);
+        }
+
+        .love-message:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 12px;
+            background: linear-gradient(to right, var(--pink-light), var(--pink-deep), var(--gold), var(--pink-deep), var(--pink-light));
+        }
+
+        .message-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--pink-deep);
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .message-title:after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--pink-medium), transparent);
+        }
+
+        .message-content {
+            font-size: 1.4rem;
+            line-height: 1.9;
+            margin-bottom: 30px;
+            text-align: left;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .highlight {
+            color: var(--pink-deep);
+            font-weight: 700;
+            background-color: var(--pink-soft);
+            padding: 2px 8px;
+            border-radius: 5px;
+        }
+
+        /* Photo Gallery dengan desain lebih mewah */
+        .photo-gallery {
+            margin-bottom: 70px;
+        }
+
+        .section-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.8rem;
+            text-align: center;
+            color: var(--pink-deep);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: "";
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 250px;
+            height: 4px;
+            background: linear-gradient(to right, transparent, var(--pink-medium), var(--gold), var(--pink-medium), transparent);
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 40px;
+            justify-content: center;
+        }
+
+        .photo-item {
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px var(--shadow);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+            border: 1px solid rgba(232, 67, 147, 0.1);
+        }
+
+        .photo-item:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(232, 67, 147, 0.35);
+        }
+
+        .photo-item:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(to right, var(--pink-light), var(--pink-deep), var(--gold), var(--pink-deep), var(--pink-light));
+            z-index: 2;
+        }
+
+        .photo-frame {
+            height: 360px;
+            overflow: hidden;
+            position: relative;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .photo-item:hover .photo {
+            transform: scale(1.08);
+        }
+
+        .photo-caption {
+            padding: 30px;
+            background-color: white;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .caption-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 140px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .photo-number {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-deep) 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 15px;
+            font-weight: bold;
+            flex-shrink: 0;
+            box-shadow: 0 5px 15px rgba(232, 67, 147, 0.3);
+            font-size: 1.1rem;
+        }
+
+        /* Fitur baru: Love Timer */
+        .love-timer {
+            background: linear-gradient(135deg, #f8a5c2 0%, #e84393 100%);
+            border-radius: 25px;
+            padding: 50px;
+            margin-bottom: 60px;
+            box-shadow: 0 15px 40px rgba(232, 67, 147, 0.25);
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timer-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.2rem;
+            margin-bottom: 30px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .timer-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .timer-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            padding: 25px 20px;
+            min-width: 130px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .timer-value {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .timer-label {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Fitur baru: Love Quotes */
+        .love-quotes {
+            background-color: white;
+            border-radius: 25px;
+            padding: 50px;
+            margin-bottom: 60px;
+            box-shadow: 0 15px 40px var(--shadow);
+            text-align: center;
+            position: relative;
+        }
+
+        .quotes-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.2rem;
+            color: var(--pink-deep);
+            margin-bottom: 40px;
+        }
+
+        .quotes-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .quote-item {
+            background-color: var(--pink-soft);
+            border-radius: 20px;
+            padding: 30px;
+            position: relative;
+            border-left: 5px solid var(--pink-deep);
+            text-align: left;
+        }
+
+        .quote-text {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .quote-author {
+            font-weight: 600;
+            color: var(--pink-deep);
+            text-align: right;
+        }
+
+        /* Fitur baru: Love Songs */
+        .love-songs {
+            background-color: white;
+            border-radius: 25px;
+            padding: 50px;
+            margin-bottom: 60px;
+            box-shadow: 0 15px 40px var(--shadow);
+        }
+
+        .songs-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .song-item {
+            background-color: var(--pink-soft);
+            border-radius: 20px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .song-item:hover {
+            border-color: var(--pink-medium);
+            transform: translateY(-5px);
+        }
+
+        .song-title {
+            font-size: 1.4rem;
+            color: var(--pink-deep);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .song-artist {
+            color: var(--text-color);
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        /* Couple Stats dengan desain lebih menarik */
+        .couple-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 70px;
+        }
+
+        .stat-item {
+            background-color: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 15px 35px var(--shadow);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(232, 67, 147, 0.3);
+        }
+
+        .stat-icon {
+            font-size: 3.5rem;
+            color: var(--pink-deep);
+            margin-bottom: 20px;
+        }
+
+        .stat-value {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--pink-deep);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.3rem;
+            color: var(--text-color);
+        }
+
+        /* Memory Timeline yang lebih menarik */
+        .timeline {
+            margin-bottom: 80px;
+        }
+
+        .timeline-container {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .timeline-container:before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--pink-light), var(--pink-deep), var(--pink-light));
+        }
+
+        .timeline-item {
+            background-color: white;
+            border-radius: 20px;
+            padding: 35px;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 35px var(--shadow);
+            position: relative;
+            width: calc(50% - 40px);
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-left: auto;
+        }
+
+        .timeline-item:nth-child(even) {
+            margin-right: auto;
+        }
+
+        .timeline-icon {
+            position: absolute;
+            top: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-deep) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            box-shadow: 0 8px 20px rgba(232, 67, 147, 0.4);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-icon {
+            right: -80px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-icon {
+            left: -80px;
+        }
+
+        .timeline-content h3 {
+            color: var(--pink-deep);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Footer yang lebih mewah */
+        footer {
+            background: linear-gradient(135deg, var(--pink-deep) 0%, #c2185b 100%);
+            padding: 50px 30px;
+            text-align: center;
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+            color: white;
+            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .footer-heart {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 3rem;
+            margin: 20px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            }
+            
+            .timeline-container:before {
+                left: 40px;
+            }
+            
+            .timeline-item {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+                margin-right: 0 !important;
+            }
+            
+            .timeline-item:nth-child(odd) .timeline-icon,
+            .timeline-item:nth-child(even) .timeline-icon {
+                left: -80px;
+                right: auto;
+            }
+        }
+
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 4rem;
+            }
+            
+            .message-title, .section-title {
+                font-size: 3rem;
+            }
+            
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+                gap: 30px;
+            }
+            
+            .photo-frame {
+                height: 320px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .couple-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .timer-container {
+                gap: 20px;
+            }
+            
+            .timer-box {
+                min-width: 100px;
+                padding: 20px 15px;
+            }
+            
+            .timer-value {
+                font-size: 2.8rem;
+            }
+            
+            .container {
+                padding: 0 20px;
+            }
+            
+            .love-message, .love-timer, .love-quotes, .love-songs {
+                padding: 35px 25px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .couple-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .timer-box {
+                min-width: 80px;
+                padding: 15px 10px;
+            }
+            
+            .timer-value {
+                font-size: 2.2rem;
+            }
+            
+            .photo-frame {
+                height: 280px;
+            }
+            
+            .caption-text {
+                font-size: 1.1rem;
+                min-height: 120px;
+            }
+            
+            .photo-caption {
+                padding: 25px 20px;
+            }
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+
+        .pulse {
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .spin-slow {
+            animation: spin 20s linear infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--pink-soft);
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, var(--pink-medium), var(--pink-deep));
+            border-radius: 10px;
+            border: 3px solid var(--pink-soft);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(to bottom, var(--pink-deep), #c2185b);
+        }
+
+        /* Efek khusus untuk foto */
+        .photo-frame:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 70%, rgba(0, 0, 0, 0.1));
+            pointer-events: none;
+        }
+
+        /* Tombol spesial */
+        .special-button {
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-deep) 100%);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(232, 67, 147, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .special-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(232, 67, 147, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Elements dengan lebih banyak ornamen -->
+    <div class="background-ornaments" id="backgroundOrnaments"></div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-ornaments" id="headerOrnaments"></div>
+        <div class="header-content">
+            <h1 class="floating">For u Alizaa</h1>
+            <p class="subtitle">Cinta yang Tak Terkatakan, Kenangan yang Tak Terlupakan</p>
+            <div class="pulse">
+                <i class="fas fa-heart" style="font-size: 4rem; color: rgba(255, 255, 255, 0.9); margin-top: 20px;"></i>
+            </div>
+            <div style="margin-top: 30px;">
+                <i class="fas fa-star" style="color: var(--gold); font-size: 1.5rem; margin: 0 10px;"></i>
+                <i class="fas fa-heart" style="color: white; font-size: 2rem; margin: 0 10px;"></i>
+                <i class="fas fa-star" style="color: var(--gold); font-size: 1.5rem; margin: 0 10px;"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Love Message Section -->
+        <section class="love-message">
+            <h2 class="message-title">Untuk Alizaa, Cinta Hidupku</h2>
+            <div class="message-content">
+                <p style="margin-bottom: 25px;">Dari semua keberuntungan yang pernah kumiliki dalam hidup, <span class="highlight">kamu adalah yang terbesar</span>. Aku, <span class="highlight">Iky</span>, tidak pernah menyangka akan menemukan cinta sejati dalam wujud manusia sesempurna dirimu di roblox:v, <span class="highlight">Alizaa</span>.</p>
+                
+                <p style="margin-bottom: 25px;">Setiap pagi aku bangun dengan senyuman karena tahu aku memiliki kamu. Setiap malam aku tidur selalu call with u terima kasih karena Tuhan memberkatiku dengan kehadiranmu. Kamu bukan hanya teman, tapi <span class="highlight">sahabat, pendamping, dan alasan terbesar kebahagiaanku</span>.</p>
+                
+                <p style="margin-bottom: 25px;">Kamu mengajariku arti cinta tanpa syarat, kesetiaan tanpa batas, dan kebahagiaan yang sederhana namun bermakna. Aku merasa, aku melihat masa depan yang penuh harapan. Aku menemukan arti kebahagiaan, aku menemukan tempat yang nyaman jika bersamamu.</p>
+                
+                <p style="font-weight: 700; text-align: center; font-size: 1.5rem; margin-top: 30px; color: var(--pink-deep);">"I Always love U lebih dari kemarin, tapi kurang dari esok"</p>
+            </div>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 20px;">
+                <div class="floating" style="animation-delay: 0s;">
+                    <i class="fas fa-heart" style="color: var(--pink-deep); font-size: 2.5rem;"></i>
+                </div>
+                <div class="floating" style="animation-delay: 1s;">
+                    <i class="fas fa-heart" style="color: var(--pink-deep); font-size: 3rem;"></i>
+                </div>
+                <div class="floating" style="animation-delay: 2s;">
+                    <i class="fas fa-heart" style="color: var(--pink-deep); font-size: 3.5rem;"></i>
+                </div>
+                <div class="floating" style="animation-delay: 3s;">
+                    <i class="fas fa-heart" style="color: var(--pink-deep); font-size: 3rem;"></i>
+                </div>
+                <div class="floating" style="animation-delay: 4s;">
+                    <i class="fas fa-heart" style="color: var(--pink-deep); font-size: 2.5rem;"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fitur baru: Love Timer -->
+        <section class="love-timer">
+            <h2 class="timer-title">Hitungan Kita Bertemu</h2>
+            <div class="timer-container">
+                <div class="timer-box">
+                    <div class="timer-value" id="loveDays">0</div>
+                    <div class="timer-label">Hari Bahagia</div>
+                </div>
+                <div class="timer-box">
+                    <div class="timer-value" id="loveHours">0</div>
+                    <div class="timer-label">Jam Bersama</div>
+                </div>
+                <div class="timer-box">
+                    <div class="timer-value" id="loveMinutes">0</div>
+                    <div class="timer-label">Menit Berharga</div>
+                </div>
+                <div class="timer-box">
+                    <div class="timer-value" id="loveSeconds">0</div>
+                    <div class="timer-label">Detik Indah</div>
+                </div>
+            </div>
+            <p style="margin-top: 30px; font-size: 1.2rem; opacity: 0.9;">Setiap detik bersamamu adalah anugerah yang tak ternilai</p>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="photo-gallery">
+            <h2 class="section-title">Album Kenangan Abadi</h2>
+            <p style="text-align: center; font-size: 1.3rem; margin-bottom: 40px; color: var(--text-color); max-width: 800px; margin-left: auto; margin-right: auto;">
+                foto foto yang selalu kamu kirim kan akan selaku ku ukir di hati ku,dan ku simpan di gallery ku
+            </p>
+            
+            <div class="gallery-container">
+                <!-- Foto 1 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 1 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765815440314-cab1c23d-3468-4417-ab9e-7639bb645362.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">01</span>
+                            Kamu ingat?,ini adalah saat saat dimana pertama kali aku mulai berani untuk chat kamu di discord.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 2 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 2 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765815263310-9074ba14-008d-4252-b590-f342351dedc0.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">02</span>
+                            Dan ini saat saat pertama kali kita bertukar whatsapp,Anjay kiw kiw.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 3 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765814296267-2e5f6b5a-3c49-4c07-9743-437983baa8fa.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">03</span>
+                            Menurutku kamu itu bukan sekedar cantik.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 4 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 4 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765814897050-7d60800c-645c-472b-875a-e13082aa71e5.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">04</span>
+                            beautiful.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 5 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 5 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765814791191-44e3d5c4-989d-4779-8e08-f91269b1e00d.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">05</span>
+                            pretty.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 6 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 6 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765814542941-6ebb6172-40f9-4d56-a4c6-daaef309959c.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">06</span>
+                            Pokoknya all in yours deh.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 7 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 7 ==================== -->
+                        <img class="photo" src="https://used-black-fqiy62vgg0-2a2nlaoht2.edgeone.dev/1765807443863.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">07</span>
+                            Ini juga awal awal kita bener bener pd buat on cam tau.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 8 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 8 ==================== -->
+                        <img class="photo" src="https://retired-copper-skqky6grq4-rwdkhwc1xk.edgeone.dev/1765807565706.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">08</span>
+                            Bonus wowkwowkwok.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 9 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 9 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765815168400-d76bff7e-26f9-4a63-a6a6-aab30fc4bce8.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">09</span>
+                            Ketiduran bang?.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 10 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 10 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765815207850-b5231f42-d30e-41ea-b073-9e20aa543a58.jpg" alt="Foto Iky & Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">10</span>
+                            My kinyis kinyis.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 11 -->
+                <div class="photo-item">
+                    <div class="photo-frame">
+                        <!-- ==================== GANTI FOTO 11 ==================== -->
+                        <img class="photo" src="https://image2url.com/images/1765815093714-38f325b1-8ed5-4d95-aaeb-e98a7249320c.jpg" alt="Album Pict Alizaa">
+                    </div>
+                    <div class="photo-caption">
+                        <div class="caption-text">
+                            <span class="photo-number">11</span>
+                            Spill kraken dong aowkwowkok.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <button class="special-button" onclick="showLoveMessage()">
+                    <i class="fas fa-heart"></i> Tunjukkan Cintaku
+                </button>
+            </div>
+        </section>
+
+        <!-- Fitur baru: Love Quotes -->
+        <section class="love-quotes">
+            <h2 class="quotes-title">Kata-Kata Cinta Untukmu</h2>
+            <div class="quotes-container">
+                <div class="quote-item">
+                    <p class="quote-text">"Cinta sejati tidak buta - ia melihat tetapi mengabaikan ketidaksempurnaan, menerima kelemahan, dan merayakan keunikan."</p>
+                    <p class="quote-author">- Untuk Alizaa, my love</p>
+                </div>
+                <div class="quote-item">
+                    <p class="quote-text">"Aku tidak butuh surga di akhirat, karena bersamamu di dunia ini sudah lebih dari cukup kebahagiaan."</p>
+                    <p class="quote-author">- Iky untuk Alizaa</p>
+                </div>
+                <div class="quote-item">
+                    <p class="quote-text">"Jika cinta diukur dengan waktu, maka cintaku padamu adalah keabadian. Jika diukur dengan kata, maka tak cukup halaman dunia ini."</p>
+                    <p class="quote-author">- Dari hatiku untukmu</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Stats -->
+        <section class="couple-stats">
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="stat-value">∞</div>
+                <div class="stat-label">Cinta Tak Terhingga</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-laugh-beam"></i>
+                </div>
+                <div class="stat-value">100%</div>
+                <div class="stat-label">Kebahagiaan Bersama</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-kiss-wink-heart"></i>
+                </div>
+                <div class="stat-value">11/11</div>
+                <div class="stat-label">Kesempurnaan Cinta</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-infinity"></i>
+                </div>
+                <div class="stat-value">Selamanya</div>
+                <div class="stat-label">Komitmen Kita</div>
+            </div>
+        </section>
+
+        <!-- Fitur baru: Love Songs -->
+        <section class="love-songs">
+            <h2 class="section-title">Lagu Cinta Kita</h2>
+            <p style="text-align: center; font-size: 1.3rem; margin-bottom: 20px; color: var(--text-color);">
+                Lagu-lagu yang mengingatkanku padamu
+            </p>
+            
+            <div class="songs-container">
+                <div class="song-item">
+                    <div class="song-title">Perfect</div>
+                    <div class="song-artist">Ed Sheeran</div>
+                    <p style="font-size: 1rem; line-height: 1.6;">"Karena kita masih muda, dan kita masih saling mencari. Tapi aku telah menemukan cintaku, sayang..."</p>
+                </div>
+                
+                <div class="song-item">
+                    <div class="song-title">All of Me</div>
+                    <div class="song-artist">John Legend</div>
+                    <p style="font-size: 1rem; line-height: 1.6;">"Berikan semua dirimu untukku, aku akan memberikan semua diriku untukmu..."</p>
+                </div>
+                
+                <div class="song-item">
+                    <div class="song-title">I Will Always Love You</div>
+                    <div class="song-artist">Whitney Houston</div>
+                    <p style="font-size: 1rem; line-height: 1.6;">"Dan aku akan selalu mencintaimu, aku akan selalu mencintaimu..."</p>
+                </div>
+                
+                <div class="song-item">
+                    <div class="song-title">Can't Help Falling in Love</div>
+                    <div class="song-artist">Elvis Presley</div>
+                    <p style="font-size: 1rem; line-height: 1.6;">"Bijaksanakah jika aku jatuh cinta? Seperti sungai mengalir pasti menuju laut..."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Timeline -->
+        <section class="timeline">
+            <h2 class="section-title">Perjalanan Indah Kita</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Pertemuan Tak Terlupakan</h3>
+                        <p>Hari itu matahari bersinar lebih terang,aku bisa menemukan mu tanpa sengaja menemukan mu saat bermain indo hangout bersama bang opunk,dll.dan awalnya si grogi parah ekwkwk.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Long talk</h3>
+                        <p>Nervous campur bahagia.aku gak expect banget bahwa karena suatu masalah kita bisa sedeket ini dan jujur,aku minta maap sering buat kamu nangis T_T.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>On Cam</h3>
+                        <p>Berbaring di atas rumput, menghitung bintang, dan bercerita tentang mimpi. Saat itulah aku sadar, aku tidak ingin malam seperti itu berakhir, dan aku tidak ingin melewatkan malam-malam lainnya tanpamu.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Masa Depan Bersama</h3>
+                        <p>Aku tidak bisa membayangkan masa depan tanpamu. Bersamamu, aku ingin membangun rumah yang penuh tawa,dan bisa bebas dari kata lingkungan yang toxic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-heart">
+                <i class="fas fa-heart pulse" style="animation-delay: 0s;"></i>
+                <i class="fas fa-heart pulse" style="animation-delay: 1s;"></i>
+                <i class="fas fa-heart pulse" style="animation-delay: 2s;"></i>
+            </div>
+            <h3 style="font-family: 'Dancing Script', cursive; font-size: 3rem; margin-bottom: 15px;">For u Alizaa</h3>
+            <p style="font-size: 1.3rem; margin-bottom: 20px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                "Cinta sejati tidak terlihat dengan mata, tetapi dirasakan dengan hati. Dan hatiku tahu, kamu adalah cinta sejatiku."
+            </p>
+            <p style="margin-top: 25px; font-size: 1rem; opacity: 0.8;">Dibuat dengan sepenuh hati oleh Iky untuk Alizaa</p>
+            <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.7;">11 Foto Kenangan Abadi | Cinta Tak Terbatas | Selamanya dan Seterusnya</p>
+            
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 20px; font-size: 1.5rem;">
+                <i class="fas fa-heart" style="color: rgba(255, 255, 255, 0.7);"></i>
+                <i class="fas fa-star" style="color: var(--gold);"></i>
+                <i class="fas fa-heart" style="color: rgba(255, 255, 255, 0.7);"></i>
+                <i class="fas fa-star" style="color: var(--gold);"></i>
+                <i class="fas fa-heart" style="color: rgba(255, 255, 255, 0.7);"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tanggal mulai chat kita
+        const loveStartDate = new Date('2025-10-1pT05:07:00');
+        
+        // Update love timer
+        function updateLoveTimer() {
+            const now = new Date();
+            const diff = now - loveStartDate;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('loveDays').textContent = days;
+            document.getElementById('loveHours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('loveMinutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('loveSeconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Update timer setiap detik
+        setInterval(updateLoveTimer, 1000);
+        updateLoveTimer(); // Initial call
+        
+        // Create background ornaments
+        const backgroundOrnaments = document.getElementById('backgroundOrnaments');
+        const ornamentTypes = ['heart', 'bear', 'flower', 'star', 'ring'];
+        const ornamentIcons = {
+            'heart': 'fas fa-heart',
+            'bear': 'fas fa-paw',
+            'flower': 'fas fa-spa',
+            'star': 'fas fa-star',
+            'ring': 'fas fa-gem'
+        };
+        
+        // Create 100 ornaments
+        for (let i = 0; i < 100; i++) {
+            const ornament = document.createElement('div');
+            const type = ornamentTypes[Math.floor(Math.random() * ornamentTypes.length)];
+            ornament.className = `ornament ${type}`;
+            ornament.innerHTML = `<i class="${ornamentIcons[type]}"></i>`;
+            
+            // Random position
+            ornament.style.left = `${Math.random() * 100}%`;
+            ornament.style.top = `${Math.random() * 100}%`;
+            
+            // Random size
+            const size = Math.random() * 20 + 15;
+            ornament.style.fontSize = `${size}px`;
+            
+            // Random opacity
+            ornament.style.opacity = `${Math.random() * 0.1 + 0.03}`;
+            
+            // Random rotation
+            const rotation = Math.random() * 360;
+            ornament.style.transform = `rotate(${rotation}deg)`;
+            
+            // Random animation
+            const duration = Math.random() * 20 + 10;
+            const delay = Math.random() * 5;
+            ornament.style.animation = `float ${duration}s ease-in-out infinite`;
+            ornament.style.animationDelay = `${delay}s`;
+            
+            backgroundOrnaments.appendChild(ornament);
+        }
+        
+        // Create header ornaments
+        const headerOrnaments = document.getElementById('headerOrnaments');
+        for (let i = 0; i < 30; i++) {
+            const ornament = document.createElement('div');
+            ornament.className = 'ornament heart';
+            ornament.innerHTML = '<i class="fas fa-heart"></i>';
+            
+            ornament.style.left = `${Math.random() * 100}%`;
+            ornament.style.top = `${Math.random() * 100}%`;
+            ornament.style.fontSize = `${Math.random() * 15 + 10}px`;
+            ornament.style.opacity = `${Math.random() * 0.2 + 0.05}`;
+            ornament.style.color = 'rgba(255, 255, 255, 0.7)';
+            
+            const duration = Math.random() * 8 + 5;
+            const delay = Math.random() * 3;
+            ornament.style.animation = `float ${duration}s ease-in-out infinite`;
+            ornament.style.animationDelay = `${delay}s`;
+            
+            headerOrnaments.appendChild(ornament);
+        }
+        
+        // Interactive photo items
+        const photoItems = document.querySelectorAll('.photo-item');
+        photoItems.forEach((item, index) => {
+            item.addEventListener('mouseenter', function() {
+                this.style.zIndex = '10';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.zIndex = '1';
+            });
+            
+            // Add click effect to show love message
+            item.addEventListener('click', function() {
+                const messages = [
+                    "Aku mencintaimu, Alizaa!",
+                    "Kamu adalah segalanya bagiku",
+                    "Bersamamu adalah anugerah terbesar",
+                    "Aku bersyukur setiap hari memilikimu",
+                    "Cintaku padamu tak terhingga"
+                ];
+                const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+                
+                // Create a temporary love message
+                const loveMsg = document.createElement('div');
+                loveMsg.textContent = randomMessage;
+                loveMsg.style.position = 'fixed';
+                loveMsg.style.top = '50%';
+                loveMsg.style.left = '50%';
+                loveMsg.style.transform = 'translate(-50%, -50%)';
+                loveMsg.style.background = 'linear-gradient(135deg, #f8a5c2 0%, #e84393 100%)';
+                loveMsg.style.color = 'white';
+                loveMsg.style.padding = '20px 40px';
+                loveMsg.style.borderRadius = '50px';
+                loveMsg.style.fontSize = '1.5rem';
+                loveMsg.style.fontWeight = 'bold';
+                loveMsg.style.zIndex = '1000';
+                loveMsg.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
+                loveMsg.style.animation = 'pulse 0.5s ease-in-out';
+                
+                document.body.appendChild(loveMsg);
+                
+                // Remove after 2 seconds
+                setTimeout(() => {
+                    loveMsg.style.opacity = '0';
+                    loveMsg.style.transition = 'opacity 0.5s ease';
+                    setTimeout(() => {
+                        document.body.removeChild(loveMsg);
+                    }, 500);
+                }, 2000);
+            });
+        });
+        
+        // Show love message function
+        function showLoveMessage() {
+            const messages = [
+                "Iky mencintai Alizaa lebih dari apapun!",
+                "Kamu adalah wanita terhebat dalam hidupku!",
+                "Aku berjanji akan selalu menyayangimu!",
+                "Bersamamu adalah takdir terindahku!",
+                "Cintaku padamu abadi selamanya!"
+            ];
+            
+            // Create heart rain effect
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '<i class="fas fa-heart" style="color:#e84393;"></i>';
+                    heart.style.position = 'fixed';
+                    heart.style.top = '-50px';
+                    heart.style.left = `${Math.random() * 100}%`;
+                    heart.style.fontSize = `${Math.random() * 20 + 15}px`;
+                    heart.style.opacity = '0.8';
+                    heart.style.zIndex = '9999';
+                    heart.style.pointerEvents = 'none';
+                    
+                    document.body.appendChild(heart);
+                    
+                    // Animate falling
+                    const animation = heart.animate([
+                        { top: '-50px', opacity: 1 },
+                        { top: '100vh', opacity: 0 }
+                    ], {
+                        duration: Math.random() * 3000 + 2000,
+                        easing: 'cubic-bezier(0.215, 0.61, 0.355, 1)'
+                    });
+                    
+                    // Remove after animation
+                    animation.onfinish = () => {
+                        document.body.removeChild(heart);
+                    };
+                }, i * 100);
+            }
+            
+            // Show message
+            alert("Untuk Alizaa dari Iky:\n\nAku mencintaimu lebih dari kata-kata bisa ungkapkan. Kamu adalah alasan kebahagiaanku setiap hari. Terima kasih telah menjadi wanita terhebat dalam hidupku. Aku berjanji akan selalu menyayangimu dan membuatmu bahagia selamanya. ❤️");
+        }
+        
+        // Console love message
+        console.log("%c❤️❤️❤️ UNTUK ALIZAA DARI IKY ❤️❤️❤️", "color: #e84393; font-size: 24px; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.2);");
+        console.log("%cKamu adalah anugerah terindah dalam hidupku. Setiap hari bersamamu adalah berkah yang tak ternilai.", "color: #f78fb3; font-size: 16px;");
+        console.log("%cWebsite ini dibuat dengan 11 foto spesial kenangan kita. Ganti link foto di kode dengan foto-foto kita yang indah!", "color: #e84393; font-size: 14px; font-weight: bold;");
+        
+        // Randomize animation delays for elements
+        document.querySelectorAll('.floating').forEach((el, i) => {
+            el.style.animationDelay = `${i * 0.5}s`;
+        });
+        
+        // Make stat items interactive
+        document.querySelectorAll('.stat-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.stat-icon i');
+                const originalClass = icon.className;
+                icon.className = 'fas fa-heart';
+                
+                setTimeout(() => {
+                    icon.className = originalClass;
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+  </html>
